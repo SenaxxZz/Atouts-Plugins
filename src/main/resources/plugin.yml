@@ -1,0 +1,49 @@
+name: Atouts
+version: 2.0.0
+author: SenaxZz
+main: fr.senaxzzonyt.atouts.Main
+description: Achète des atouts (effets de potion) avec l'argent du serveur.
+depend:
+  - Vault
+softdepend:
+  - LuckPerms
+
+commands:
+  atouts:
+    description: Ouvre le menu des atouts ou gère ceux des joueurs.
+    usage: /atouts [give|delete|check|reload|help]
+
+permissions:
+  atouts.use:
+    description: Permet d'ouvrir le menu des atouts.
+    default: true
+  atouts.help:
+    description: Permet d'afficher l'aide.
+    default: true
+  atouts.reload:
+    description: Permet de recharger la configuration.
+    default: op
+  atouts.give:
+    description: Permet de donner un atout à un joueur.
+    default: op
+  atouts.delete:
+    description: Permet de retirer un atout à un joueur.
+    default: op
+  atouts.checkpurchases:
+    description: Permet de voir les atouts d'un joueur.
+    default: op
+  atouts.force:
+    description: Donne l'effet Force I.
+    default: false
+  atouts.speed:
+    description: Donne l'effet Speed I.
+    default: false
+  atouts.haste:
+    description: Donne l'effet Haste I.
+    default: false
+  atouts.fireresistance:
+    description: Donne l'effet Fire Resistance.
+    default: false
+  atouts.nightvision:
+    description: Donne l'effet Night Vision.
+    default: false

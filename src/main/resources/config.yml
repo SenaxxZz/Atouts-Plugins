@@ -1,0 +1,41 @@
+prices:
+  force: 100000
+  speed: 800
+  haste: 600
+  nightvision: 500
+  fireresistance: 700
+
+messages:
+  prefix: "&6[Atouts] &f"
+  no-permission: "&cVous n'avez pas la permission d'utiliser cette commande."
+  player-only: "&cLe menu des atouts s'ouvre en jeu."
+  player-not-found: "&cLe joueur {player} n'est pas connecté."
+  invalid-perk: "&cAtout inconnu : {perk}. Atouts valides : {list}."
+  unknown-subcommand: "&cSous-commande inconnue : {sub}. Essayez /atouts help."
+  usage: "&cUtilisation : {usage}"
+  luckperms-missing: "&cLuckPerms est introuvable. Cette action est impossible."
+  permission-failed: "&cImpossible d'enregistrer la permission. Réessayez plus tard."
+  economy-missing: "&cL'économie du serveur est indisponible. Cette action est impossible."
+  not-enough-money: "&cIl vous manque {missing} pour acheter {perk}."
+  purchase-failed: "&cLe paiement a échoué. Aucun atout n'a été ajouté."
+  purchase-refunded: "&cL'achat de {perk} a échoué. Vous avez été remboursé ({price})."
+  refund-failed: "&cLe remboursement de {price} pour {perk} a échoué. Contactez un administrateur."
+  purchase-success: "&aVous avez acheté {perk} pour {price}. L'effet est actif."
+  perk-enabled: "&a{perk} est activé."
+  perk-disabled: "&e{perk} est désactivé. Rouvrez le menu pour le réactiver."
+  give-success: "&a{perk} a été ajouté à {player}."
+  give-already: "&e{player} possède déjà {perk}."
+  delete-success: "&a{perk} a été retiré à {player}."
+  delete-not-owned: "&e{player} ne possède pas {perk}."
+  reload-success: "&aConfiguration rechargée."
+  check-header: "&6Atouts de {player} :"
+  check-owned: "&aPossédé"
+  check-not-owned: "&cNon possédé"
+  help-header: "&6=== Atouts - Aide ==="
+  help:
+    - "&6/atouts &7: ouvre le menu des atouts."
+    - "&6/atouts give <joueur> <atout> &7: ajoute un atout à un joueur."
+    - "&6/atouts delete <joueur> <atout> &7: retire un atout à un joueur."
+    - "&6/atouts check <joueur> &7: affiche les atouts d'un joueur."
+    - "&6/atouts reload &7: recharge la configuration."
+    - "&6/atouts help &7: affiche cette aide."
